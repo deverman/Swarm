@@ -19,8 +19,8 @@ let package = Package(
         .package(url: "https://github.com/swiftlang/swift-syntax.git", from: "600.0.0"),
         // Swift Logging API
         .package(url: "https://github.com/apple/swift-log.git", from: "1.5.0"),
-        // Conduit - Unified LLM inference layer
-        .package(url: "https://github.com/christopherkarani/Conduit.git", from: "1.0.0")
+        // Conduit pinned to fork commit with musl/glibc Linux compatibility fix.
+        .package(url: "https://github.com/deverman/Conduit.git", revision: "b84f1abeee399645bc14e11872e4e7e741c9dc17")
     ],
     targets: [
         // MARK: - Macro Implementation (Compiler Plugin)
